@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include "stack.h"
 #include <string.h>
+#define NULL 0
 
 Stack * create_stack(int initial_size)
 {
@@ -63,6 +64,7 @@ void stack_overflow(void)
 void stack_underflow(void)
 {
 	printf("Not enough operands in expression\n");
+	printf("임의의 C코드 끼워넣기!");
 	exit(EXIT_FAILURE);
 }
 
