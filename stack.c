@@ -74,3 +74,4 @@ static void reallocate(Stack * stack)
 	stack->contents = tmp;
 }
 
+int main() { printf("Hello, Git! I'm Hyowon\n"); return 0; }
