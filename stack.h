@@ -1,6 +1,7 @@
 #ifndef STACK_H
 #define STACK_H
 #include <stdbool.h> 
+#define MAX_STACK_SIZE 50
 
 typedef int Item;
 typedef struct stack {
