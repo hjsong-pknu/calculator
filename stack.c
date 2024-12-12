@@ -3,7 +3,10 @@
 #include "stack.h"
 #include <string.h>
 
+int globla_var=969;
+
 Stack * create_stack(int initial_size)
+
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
 	s->contents = (int *)malloc(initial_size*sizeof(Item));
