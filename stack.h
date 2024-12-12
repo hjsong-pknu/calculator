@@ -9,6 +9,8 @@ int top;
 int size;
 } Stack;
 
+// 수정: 202211604 신봉근
+
 Stack * create_stack(int initial_size);
 void make_empty(Stack *s);
 bool is_empty(Stack *s);
