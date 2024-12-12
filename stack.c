@@ -56,13 +56,13 @@ Item peek(Stack *stack)
 
 void stack_overflow(void)
 {
-	printf("Expression is too complex\n");
+	printf("Expression is too Complex\n");
 	exit(EXIT_FAILURE);
 }
 
 void stack_underflow(void)
 {
-	printf("Not enough operands in expression\n");
+	printf("Not enough operands in Expression\n");
 	exit(EXIT_FAILURE);
 }
 
