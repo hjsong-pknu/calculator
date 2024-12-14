@@ -5,6 +5,7 @@
 
 int main(void) {
 	char input[BUFFERSIZE];
+	int assignment = 1;
 	
 	printf("Enter your expression: ");
 	fflush(stdout);
