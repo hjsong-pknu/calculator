@@ -5,11 +5,13 @@
 
 Stack * create_stack(int initial_size)
 {
+	int a=1;
 	Stack * s = (Stack *)malloc(sizeof(Stack));
 	s->contents = (int *)malloc(initial_size*sizeof(Item));
 	s->top=0;
 	s->size=initial_size;
 	return s;
+	
 }
 
 void make_empty(Stack * stack)
