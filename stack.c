@@ -3,6 +3,8 @@
 #include "stack.h"
 #include <string.h>
 
+int meaningless_variable = 42;
+
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
