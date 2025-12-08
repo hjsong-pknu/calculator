@@ -74,3 +74,5 @@ static void reallocate(Stack * stack)
 	stack->contents = tmp;
 }
 
+int hello = 0;
+//202413059 김도영 edited
