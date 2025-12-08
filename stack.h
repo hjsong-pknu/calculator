@@ -2,6 +2,7 @@
 #define STACK_H
 #include <stdbool.h> 
 
+//과제용 한줄 추가
 typedef int Item;
 typedef struct stack {
 Item * contents;
@@ -18,4 +19,5 @@ Item pop(Stack *s);
 Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
+
 #endif
