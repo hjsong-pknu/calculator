@@ -3,6 +3,7 @@
 #include "stack.h"
 #include <string.h>
 
+// 코드 수정 주석 추가
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
