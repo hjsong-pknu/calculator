@@ -3,7 +3,6 @@
 #define STUDENT_ID 202111685
 #include <stdbool.h> 
 
-int student_id = 202111685;
 typedef int Item;
 typedef struct stack {
 Item * contents;
@@ -22,4 +21,5 @@ static void stack_underflow(void);
 static void reallocate(Stack * stack);
 
 #endif
+
 
