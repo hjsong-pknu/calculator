@@ -19,3 +19,5 @@ Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
 #endif
+
+// Edited by 202413059 김도영 - 과제 수행을 위한 주석 
