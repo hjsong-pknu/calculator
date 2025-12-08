@@ -3,6 +3,8 @@
 #include "stack.h"
 #include <string.h>
 
+printf("한 학기동안 수고 많으셨습니다!");
+
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
