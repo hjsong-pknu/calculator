@@ -2,6 +2,8 @@
 #define STACK_H
 #include <stdbool.h> 
 
+printf("한 학기동안 수고 많으셨습니다. 감사합니다!");
+
 typedef int Item;
 typedef struct stack {
 Item * contents;
