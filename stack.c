@@ -14,6 +14,7 @@ Stack * create_stack(int initial_size)
 
 void make_empty(Stack * stack)
 {
+	printf("202213282 심민기 과제3\n");
 	stack->top = 0;
 }
 
@@ -73,4 +74,3 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
-
