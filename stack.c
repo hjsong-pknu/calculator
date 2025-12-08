@@ -14,6 +14,7 @@ Stack * create_stack(int initial_size)
 
 void make_empty(Stack * stack)
 {
+	printf("make empty stack");
 	stack->top = 0;
 }
 
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
