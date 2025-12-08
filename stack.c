@@ -68,9 +68,11 @@ void stack_underflow(void)
 
 static void reallocate(Stack * stack)
 {
+	printf("hello world"); // 추가한 내용
 	int * tmp = (int *)malloc(2*stack->size*sizeof(Item));
 	memcpy(tmp, stack->contents, stack->size);
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
