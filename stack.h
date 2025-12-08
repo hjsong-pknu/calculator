@@ -1,5 +1,6 @@
 #ifndef STACK_H
 #define STACK_H
+#define STUDENT_ID 202111685
 #include <stdbool.h> 
 
 int student_id = 202111685;
@@ -21,3 +22,4 @@ static void stack_underflow(void);
 static void reallocate(Stack * stack);
 
 #endif
+
