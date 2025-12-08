@@ -2,11 +2,14 @@
 #define STACK_H
 #include <stdbool.h> 
 
+
+
 typedef int Item;
 typedef struct stack {
 Item * contents;
 int top;
 int size;
+int mky;
 } Stack;
 
 Stack * create_stack(int initial_size);
