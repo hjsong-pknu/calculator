@@ -9,7 +9,7 @@ int top;
 int size;
 } Stack;
 
-printf("hello word");
+printf("hello world");
 
 Stack * create_stack(int initial_size);
 void make_empty(Stack *s);
@@ -22,4 +22,5 @@ static void stack_underflow(void);
 static void reallocate(Stack * stack);
 
 #endif
+
 
