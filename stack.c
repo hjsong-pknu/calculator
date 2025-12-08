@@ -3,7 +3,7 @@
 #include "stack.h"
 #include <string.h>
 
-int student_id = 202312345;
+int student_id = 202111685;
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
@@ -74,5 +74,6 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
 
