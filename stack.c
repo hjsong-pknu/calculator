@@ -1,3 +1,5 @@
+// 202213219 박유희
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "stack.h"
@@ -73,4 +75,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 

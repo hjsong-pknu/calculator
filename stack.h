@@ -1,3 +1,5 @@
+// 202213219 박유희
+
 #ifndef STACK_H
 #define STACK_H
 #include <stdbool.h> 
@@ -18,4 +20,5 @@ Item pop(Stack *s);
 Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
+
 #endif
