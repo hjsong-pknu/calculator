@@ -2,6 +2,8 @@
 #define STACK_H
 #include <stdbool.h> 
 
+// stack.h 메세지에 주석 1줄 추가
+
 typedef int Item;
 typedef struct stack {
 Item * contents;
@@ -18,4 +20,5 @@ Item pop(Stack *s);
 Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
+
 #endif
