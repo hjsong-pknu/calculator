@@ -74,3 +74,4 @@ static void reallocate(Stack * stack)
 	stack->contents = tmp;
 }
 
+int num = 2022132525;
