@@ -3,6 +3,10 @@
 #include "stack.h"
 #include <string.h>
 
+void printname() {
+	printf("202213337 윤장민");
+}
+
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
