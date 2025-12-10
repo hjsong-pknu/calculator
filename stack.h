@@ -2,6 +2,7 @@
 #define STACK_H
 #include <stdbool.h> 
 
+void print_linux(void);
 typedef int Item;
 typedef struct stack {
 Item * contents;
