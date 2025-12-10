@@ -57,6 +57,7 @@ Item peek(Stack *stack)
 void stack_overflow(void)
 {
 	printf("Expression is too complex\n");
+	printf("hello world\n");
 	exit(EXIT_FAILURE);
 }
 
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
