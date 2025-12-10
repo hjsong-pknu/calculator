@@ -69,8 +69,7 @@ void stack_underflow(void)
 static void reallocate(Stack * stack)
 {
 	int * tmp = (int *)malloc(2*stack->size*sizeof(Item));
-	memcpy(tmp, stack->contents, stack->size);
+	memcpy(tmp, stack->contents, stack->size * sizeof(Item));
 	free(stack->contents);
 	stack->contents = tmp;
 }
-
