@@ -3,9 +3,10 @@
 #include "stack.h"
 #include <string.h>
 
-printf("This code was modified by 202213044 guminjun");
 Stack * create_stack(int initial_size)
 {
+	printf("This code was modified by 202213044 guminjun");
+	
 	Stack * s = (Stack *)malloc(sizeof(Stack));
 	s->contents = (int *)malloc(initial_size*sizeof(Item));
 	s->top=0;
@@ -74,5 +75,6 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
 
