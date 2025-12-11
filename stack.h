@@ -1,3 +1,4 @@
+// 202213315 오운서 - 과제 제출을 위해 stack.h를 수정하였습니다.
 #ifndef STACK_H
 #define STACK_H
 #include <stdbool.h> 
@@ -18,4 +19,5 @@ Item pop(Stack *s);
 Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
+
 #endif
