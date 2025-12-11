@@ -1,3 +1,4 @@
+// 202213315 오운서 - 과제 제출을 위해 코드 수정하였습니다.
 #include <stdio.h>
 #include <stdlib.h>
 #include "stack.h"
@@ -32,7 +33,7 @@ void push(Stack * stack, Item i)
 	if (stack->top>=stack->size-1)
 		reallocate(stack);
 	stack->contents[stack->top++] = i;
-	printf("--Pushded: %d\n", i);
+	printf("--Pushed by 오운서: %d\n", i);
 }
 
 Item pop(Stack * stack)
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
