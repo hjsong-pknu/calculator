@@ -1,3 +1,4 @@
+/* 202413349 유세은 과제 제출 위한 주석 */
 #include <stdio.h>
 #include <stdlib.h>
 #include "stack.h"
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
