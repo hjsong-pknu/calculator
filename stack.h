@@ -1,5 +1,6 @@
 #ifndef STACK_H
 #define STACK_H
+#define STUDENT_INFO_HEADER "202211100 권성현"
 #include <stdbool.h> 
 
 typedef int Item;
