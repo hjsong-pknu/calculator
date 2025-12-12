@@ -11,7 +11,7 @@ Stack * create_stack(int initial_size)
 	s->size=initial_size;
 	return s;
 }
-
+//202213171 김훈태
 void make_empty(Stack * stack)
 {
 	stack->top = 0;
