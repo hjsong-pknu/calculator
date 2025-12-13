@@ -1,3 +1,5 @@
+// 202418213 - 테미르카노브 디다르 – OSS 과제#3
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "stack.h"
@@ -73,4 +75,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
