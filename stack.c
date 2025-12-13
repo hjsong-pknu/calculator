@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include "stack.h"
 #include <string.h>
+// modified by 202418161 예투 카웅
 
 Stack * create_stack(int initial_size)
 {
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
