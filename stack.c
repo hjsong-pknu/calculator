@@ -4,7 +4,8 @@
 #include <string.h>
 
 Stack * create_stack(int initial_size)
-{
+{	
+	int My_trace = 0;
 	Stack * s = (Stack *)malloc(sizeof(Stack));
 	s->contents = (int *)malloc(initial_size*sizeof(Item));
 	s->top=0;
@@ -52,6 +53,7 @@ Item peek(Stack *stack)
 		stack_underflow();
 	else
 		return stack->contents[stack->top-1];
+	return '\0';
 }
 
 void stack_overflow(void)
