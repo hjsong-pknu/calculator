@@ -32,6 +32,7 @@ void push(Stack * stack, Item i)
 	if (stack->top>=stack->size-1)
 		reallocate(stack);
 	stack->contents[stack->top++] = i;
+	printf("[202413135 push] New item added.\n");
 	printf("--Pushded: %d\n", i);
 }
 
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
