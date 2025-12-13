@@ -19,6 +19,7 @@ void make_empty(Stack * stack)
 
 bool is_empty(Stack * stack)
 {
+	// 아 이것은 주석이라고 하는 것인가
 	return stack->top == 0;
 }
 
@@ -73,4 +74,5 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
