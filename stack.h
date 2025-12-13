@@ -5,7 +5,7 @@
 typedef int Item;
 typedef struct stack {
 Item * contents;
-int top;
+int top; // 빅뱅 탑
 int size;
 } Stack;
 
@@ -18,4 +18,5 @@ Item pop(Stack *s);
 Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
+
 #endif
