@@ -24,6 +24,7 @@ bool is_empty(Stack * stack)
 
 bool is_full(Stack * stack)
 {
+    printf("--It's full\n");
 	return false;
 }
 
