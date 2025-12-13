@@ -1,6 +1,8 @@
 #ifndef STACK_H
 #define STACK_H
+#define DEBUG_MODE 1
 #include <stdbool.h> 
+
 
 typedef int Item;
 typedef struct stack {
