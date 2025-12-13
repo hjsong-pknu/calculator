@@ -33,6 +33,7 @@ void push(Stack * stack, Item i)
 		reallocate(stack);
 	stack->contents[stack->top++] = i;
 	printf("--Pushded: %d\n", i);
+	printf("Hello, this is my modification!\n"); // 수정된 부분
 }
 
 Item pop(Stack * stack)
@@ -41,6 +42,7 @@ Item pop(Stack * stack)
 		stack_underflow();
 	else {
 		printf("--Poped: %d\n", stack->contents[stack->top-1]);
+		printf("Hello, this is my modification!\n"); // 수정된 부분
 		return stack->contents[--stack->top];
 	}
 	return '\0'; /* prevents compiler warning due to stack_underflow() call */
