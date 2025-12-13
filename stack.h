@@ -2,7 +2,7 @@
 #define STACK_H
 #include <stdbool.h> 
 
-int global_var_202413063=0;
+#define Student_Id 202413063
 
 typedef int Item;
 typedef struct stack {
@@ -22,3 +22,4 @@ static void stack_underflow(void);
 static void reallocate(Stack * stack);
 
 #endif
+
