@@ -3,7 +3,7 @@
 #include "stack.h"
 #include <string.h>
 
-int global_var_202413063=0;
+#define Student_Id 202413063
 
 Stack * create_stack(int initial_size)
 {
@@ -75,5 +75,6 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
 
