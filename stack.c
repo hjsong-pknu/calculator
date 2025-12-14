@@ -3,7 +3,6 @@
 #include "stack.h"
 #include <string.h>
 
-
 int pakmaksim;
 // 수정 박막심
 
