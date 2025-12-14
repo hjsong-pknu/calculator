@@ -3,6 +3,8 @@
 #include "stack.h"
 #include <string.h>
 
+int NUM; // 202210340 유현해 OSS 과제 3을 위한 코드 수정
+
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
