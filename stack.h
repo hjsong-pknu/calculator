@@ -3,6 +3,7 @@
 #include <stdbool.h> 
 
 extern int pakmaksim;
+//수정 박막심
 
 typedef int Item;
 typedef struct stack {
@@ -22,5 +23,6 @@ static void stack_underflow(void);
 static void reallocate(Stack * stack);
 
 #endif
+
 
 
