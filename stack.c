@@ -3,7 +3,9 @@
 #include "stack.h"
 #include <string.h>
 
+
 int pakmaksim;
+// 수정 박막심
 
 Stack * create_stack(int initial_size)
 {
@@ -75,6 +77,7 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
 
 
 
