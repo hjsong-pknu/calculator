@@ -3,6 +3,8 @@
 #include <stdbool.h> 
 
 typedef int Item;
+//코드 수정본
+typedef int StudentID_202413361; //<-- 수정한 부분
 typedef struct stack {
 Item * contents;
 int top;
@@ -18,4 +20,6 @@ Item pop(Stack *s);
 Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
+
 #endif
+
