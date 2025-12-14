@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include "stack.h"
 #include <string.h>
-
+//202413197 박성현
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
@@ -11,7 +11,7 @@ Stack * create_stack(int initial_size)
 	s->size=initial_size;
 	return s;
 }
-
+int student_202413197 = 0;
 void make_empty(Stack * stack)
 {
 	stack->top = 0;
