@@ -1,14 +1,14 @@
 #ifndef STACK_H
 #define STACK_H
 #include <stdbool.h> 
-
+//202413197 박성현
 typedef int Item;
 typedef struct stack {
 Item * contents;
 int top;
 int size;
 } Stack;
-
+extern int student_id_202413197;
 Stack * create_stack(int initial_size);
 void make_empty(Stack *s);
 bool is_empty(Stack *s);
