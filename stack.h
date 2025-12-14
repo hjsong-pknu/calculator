@@ -1,6 +1,7 @@
 #ifndef STACK_H
 #define STACK_H
 #include <stdbool.h> 
+extern pakmaksim;
 
 typedef int Item;
 typedef struct stack {
@@ -19,5 +20,7 @@ Item peek(Stack *s);
 static void stack_underflow(void);
 static void reallocate(Stack * stack);
 
+
 #endif
-// modified by 202418098 박막심
+
+
