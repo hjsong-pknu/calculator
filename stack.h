@@ -2,6 +2,8 @@
 #define STACK_H
 #include <stdbool.h> 
 
+typedef int MyNUM; // 2022210340 유현해 헤더 파일 수정
+
 typedef int Item;
 typedef struct stack {
 Item * contents;
