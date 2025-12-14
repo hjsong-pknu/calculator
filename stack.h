@@ -2,6 +2,8 @@
 #define STACK_H
 #include <stdbool.h> 
 
+#202330328 강민성 stack.h 수정
+
 typedef int Item;
 typedef struct stack {
 Item * contents;
