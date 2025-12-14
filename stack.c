@@ -3,8 +3,8 @@
 #include "stack.h"
 #include <string.h>
 
-+ int pakmaksim
-+
+int pakmaksim;
+
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
@@ -75,6 +75,9 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+
+
+
 
 
 
