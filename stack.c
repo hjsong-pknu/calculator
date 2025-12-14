@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include "stack.h"
 #include <string.h>
-c
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
@@ -73,5 +72,6 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
+// modified by 202418098 박막심
 
 
