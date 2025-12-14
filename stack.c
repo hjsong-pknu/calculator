@@ -74,3 +74,4 @@ static void reallocate(Stack * stack)
 	stack->contents = tmp;
 }
 
+int assignmentForStackC = 0;
