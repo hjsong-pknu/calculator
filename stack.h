@@ -9,6 +9,8 @@ int top;
 int size;
 } Stack;
 
+int assignmentForStackH = 0;
+
 Stack * create_stack(int initial_size);
 void make_empty(Stack *s);
 bool is_empty(Stack *s);
