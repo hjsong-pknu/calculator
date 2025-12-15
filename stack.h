@@ -1,5 +1,6 @@
 #ifndef STACK_H
 #define STACK_H
+#define My_ID_H "202330387 HwangNaGyeong"
 #include <stdbool.h> 
 
 typedef int Item;
