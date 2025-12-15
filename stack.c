@@ -3,6 +3,8 @@
 #include "stack.h"
 #include <string.h>
 
+const char* My_ID = "202330387 HwangNaGyeong";
+
 Stack * create_stack(int initial_size)
 {
 	Stack * s = (Stack *)malloc(sizeof(Stack));
