@@ -73,4 +73,4 @@ static void reallocate(Stack * stack)
 	free(stack->contents);
 	stack->contents = tmp;
 }
-
+//sumin cho 20251215
