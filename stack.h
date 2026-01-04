@@ -2,6 +2,7 @@
 #define STACK_H
 #include <stdbool.h> 
 
+typedef int My_trace;
 typedef int Item;
 typedef struct stack {
 Item * contents;
